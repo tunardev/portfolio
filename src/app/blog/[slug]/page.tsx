@@ -7,7 +7,7 @@ import { DitherHeader } from "@/components/DitherHeader";
 import { Glyph } from "@/components/Glyph";
 import { PostList } from "@/components/PostList";
 import { PostRow } from "@/components/PostRow";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { HeaderActions } from "@/components/HeaderActions";
 import { jsonLdScript } from "@/lib/jsonld";
 import { formatMonthLong, getPost, getPosts, type PostElementClassNames, renderMarkdown } from "@/lib/posts";
 import { BLOG_ID, PERSON_ID, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -119,7 +119,7 @@ export default async function PostPage({ params }: Params) {
           <Chevron direction="left" />
           blog
         </Link>
-        <ThemeToggle />
+        <HeaderActions />
       </div>
 
       <header {...stylex.props(styles.header)}>

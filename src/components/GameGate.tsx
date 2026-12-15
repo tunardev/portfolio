@@ -4,7 +4,7 @@ import * as stylex from "@stylexjs/stylex";
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { MarkIcon } from "./Mark";
-import { ThemeToggle } from "./ThemeToggle";
+import { HeaderActions } from "./HeaderActions";
 import { loadNet } from "./game/model";
 import { fetchStats, type Stats } from "./game/stats";
 import { shared } from "@/styles/shared";
@@ -57,7 +57,7 @@ export function GameGate({ children }: { children: ReactNode }) {
           </button>
           <span>Tunar</span>
         </h1>
-        <ThemeToggle />
+        <HeaderActions />
       </div>
       {isOpen ? <FourInARow onClose={closeGame} stats={stats} onStats={setStats} /> : children}
     </>

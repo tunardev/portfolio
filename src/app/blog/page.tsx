@@ -5,7 +5,7 @@ import { Chevron } from "@/components/Chevron";
 import { HomeLink } from "@/components/HomeLink";
 import { PostList } from "@/components/PostList";
 import { PostRow } from "@/components/PostRow";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { HeaderActions } from "@/components/HeaderActions";
 import { jsonLdScript } from "@/lib/jsonld";
 import { getPosts } from "@/lib/posts";
 import { AUTHOR, BLOG_DESCRIPTION, BLOG_ID, BLOG_TAGLINE, PERSON_ID, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -70,7 +70,7 @@ export default async function BlogIndex() {
     <main {...stylex.props(shared.column)}>
       <div {...stylex.props(shared.header, styles.header)}>
         <HomeLink />
-        <ThemeToggle />
+        <HeaderActions />
       </div>
 
       <h1 {...stylex.props(shared.prose, styles.title)}>Blog. {BLOG_TAGLINE}</h1>

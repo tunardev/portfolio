@@ -1,7 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import type { Metadata } from "next";
 import { HomeLink } from "@/components/HomeLink";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { HeaderActions } from "@/components/HeaderActions";
 import { FriendGame } from "@/components/game/FriendGame";
 import { shared } from "@/styles/shared";
 
@@ -26,7 +26,7 @@ export default async function PlayPage({ params }: { params: Promise<{ id: strin
     <main {...stylex.props(shared.column)}>
       <div {...stylex.props(shared.header)}>
         <HomeLink />
-        <ThemeToggle />
+        <HeaderActions />
       </div>
 
       <FriendGame key={matchId} id={matchId} />
