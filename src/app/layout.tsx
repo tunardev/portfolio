@@ -2,6 +2,7 @@ import * as stylex from "@stylexjs/stylex";
 import type { Metadata, Viewport } from "next";
 import { Geist, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { Snowfall } from "@/components/Snowfall";
 import { AUTHOR, PROFILES, SITE_DESCRIPTION, SITE_NAME, SITE_URL, X_HANDLE } from "@/lib/site";
 import { themeMarker } from "@/styles/markers.stylex";
 import { colors, fonts, fontSizes, lineHeights } from "@/styles/tokens.stylex";
@@ -102,6 +103,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body {...stylex.props(styles.body)}>
         {children}
+        <Snowfall />
         <Analytics />
       </body>
     </html>
